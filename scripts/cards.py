@@ -259,8 +259,9 @@ def cat_card(c: Canvas, P: dict, bx: float, by: float, bw: float, bh: float, px:
         t0 = 5.0 + i * 0.09
         nm = loop_move(c, f"ny{i}", T, [(0, "translateY(0)"), (t0, "translateY(0)"),
                                         (t0 + .1, "translateY(-4px)"), (t0 + .26, "translateY(0)"), (T, "translateY(0)")])
+        fill = 'fill="' + P["accent2"] + '"'
         c.add(f'<g class="{clock.show(4.9, 6.6)}"><g class="{nm}">'
-              f'{glyph(c, ch, mx + i * ms * 0.6, by + bh - 22, ms, True, (), "fill=\"" + P["accent2"] + "\"")}'
+              f'{glyph(c, ch, mx + i * ms * 0.6, by + bh - 22, ms, True, (), fill)}'
               f'</g></g>')
 
 
