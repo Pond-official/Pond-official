@@ -19,29 +19,51 @@ PAD = 24
 # ------------------------------------------------------------------ helpers
 
 def window(c: Canvas, P: dict, h: float, title: str) -> tuple[float, float]:
-    """Draw the terminal window and return the content origin."""
+    """Draw a HarmonyOS-style phone window and return the content origin.
+
+    No desktop chrome: the card reads like a phone front - the title sits on
+    the left where a phone keeps its clock, the capsule is centred, and
+    signal plus battery hug the right edge.
+    """
     x, y, w = M, M, c.w - 2 * M
     wh = h - 2 * M
     dark = P["name"] == "dark"
+    r = 24  # HarmonyOS cards keep their corners generous
     c.define(
         "drop",
         '<filter id="drop" x="-6%" y="-8%" width="112%" height="125%">'
-        f'<feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="{P["shadow"]}" '
-        f'flood-opacity="{0.5 if dark else 0.12}"/></filter>',
+        f'<feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="{P["shadow"]}" '
+        f'flood-opacity="{0.45 if dark else 0.10}"/></filter>',
     )
     c.add(
-        f'<rect x="{x}" y="{y}" width="{w}" height="{wh}" rx="12" fill="{P["base"]}" filter="url(#drop)"/>',
-        f'<path d="M{x},{y + BAR_H} V{y + 12} a12,12 0 0 1 12,-12 H{x + w - 12} a12,12 0 0 1 12,12 V{y + BAR_H} Z" '
-        f'fill="{P["mantle"]}"/>',
-        f'<path d="M{x},{y + BAR_H} H{x + w}" stroke="{P["crust"]}"/>',
-        f'<rect x="{x + .5}" y="{y + .5}" width="{w - 1}" height="{wh - 1}" rx="11.5" fill="none" '
+        f'<rect x="{x}" y="{y}" width="{w}" height="{wh}" rx="{r}" fill="{P["base"]}" filter="url(#drop)"/>',
+        f'<rect x="{x + .5}" y="{y + .5}" width="{w - 1}" height="{wh - 1}" rx="{r - .5}" fill="none" '
         f'stroke="{P["surface0"]}"/>',
     )
-    for i, key in enumerate(("accent", "fg", "mute")):
-        c.add(f'<circle cx="{x + 20 + i * 20}" cy="{y + BAR_H / 2}" r="6" fill="{P[key]}"/>')
-    t = Term(c, P, 0, y + (BAR_H - 12.5 * 1.4) / 2, size=12.5, lh=1.4)
-    t.x = x + (w - cells(title) * t.cw) / 2
+    ink = P["subtext0"]
+    cy = y + BAR_H / 2
+    # the title sits on the left, where a phone keeps its clock
+    t = Term(c, P, x + 18, y + (BAR_H - 12.5 * 1.4) / 2, size=12.5, lh=1.4)
     c.add(t.text(0, 0, title, "subtext0"))
+    # the capsule: HarmonyOS' centred pill, with the camera lens inside
+    cap_w, cap_h = 58, 16
+    cx = x + w / 2
+    pill = "#050309" if dark else "#100b19"
+    c.add(
+        f'<rect x="{cx - cap_w / 2:.1f}" y="{cy - cap_h / 2:.1f}" width="{cap_w}" height="{cap_h}" '
+        f'rx="{cap_h / 2}" fill="{pill}"/>',
+        f'<circle cx="{cx + cap_w / 2 - 9:.1f}" cy="{cy:.1f}" r="2.6" fill="{mix(pill, "#ffffff", .18)}"/>',
+    )
+    # signal bars, then a battery, on the right of the status row
+    right = x + w - 18
+    c.add(
+        "".join(f'<rect x="{right - 46 + i * 3.8:.1f}" y="{cy + 4.5 - (3.4 + i * 1.9):.1f}" width="2.2" '
+                f'height="{3.4 + i * 1.9:.1f}" rx="1.1" fill="{ink}"/>' for i in range(4)),
+        f'<rect x="{right - 22:.1f}" y="{cy - 4.75:.1f}" width="19" height="9.5" rx="2.6" fill="none" '
+        f'stroke="{ink}" stroke-width="1.3"/>',
+        f'<rect x="{right - 20.4:.1f}" y="{cy - 2.9:.1f}" width="13.4" height="5.8" rx="1.3" fill="{ink}"/>',
+        f'<rect x="{right - 1.4:.1f}" y="{cy - 2.4:.1f}" width="1.8" height="4.8" rx=".9" fill="{ink}"/>',
+    )
     return x + PAD, y + BAR_H + 16
 
 
