@@ -19,16 +19,16 @@ PAD = 24
 # ------------------------------------------------------------------ helpers
 
 def window(c: Canvas, P: dict, h: float, title: str) -> tuple[float, float]:
-    """Draw a HarmonyOS-style phone window and return the content origin.
+    """Draw a HarmonyOS-style desktop window and return the content origin.
 
-    No desktop chrome: the card reads like a phone front - the title sits on
-    the left where a phone keeps its clock, the capsule is centred, and
-    signal plus battery hug the right edge.
+    Desktop chrome, not phone chrome: a flat title bar carries the title on
+    the left, and the minimise / maximise / close controls sit on the right
+    behind a hairline - the way a HarmonyOS PC window is dressed.
     """
     x, y, w = M, M, c.w - 2 * M
     wh = h - 2 * M
     dark = P["name"] == "dark"
-    r = 24  # HarmonyOS cards keep their corners generous
+    r = 24  # HarmonyOS keeps its window corners generous
     c.define(
         "drop",
         '<filter id="drop" x="-6%" y="-8%" width="112%" height="125%">'
@@ -42,27 +42,19 @@ def window(c: Canvas, P: dict, h: float, title: str) -> tuple[float, float]:
     )
     ink = P["subtext0"]
     cy = y + BAR_H / 2
-    # the title sits on the left, where a phone keeps its clock
+    # flat title bar: the title on the left, same background as the content
     t = Term(c, P, x + 18, y + (BAR_H - 12.5 * 1.4) / 2, size=12.5, lh=1.4)
     c.add(t.text(0, 0, title, "subtext0"))
-    # the capsule: HarmonyOS' centred pill, with the camera lens inside
-    cap_w, cap_h = 58, 16
-    cx = x + w / 2
-    pill = "#050309" if dark else "#100b19"
+    # window controls on the right: minimise, maximise, close - thin strokes,
+    # with a hairline setting them apart from the title area
+    bx = x + w
     c.add(
-        f'<rect x="{cx - cap_w / 2:.1f}" y="{cy - cap_h / 2:.1f}" width="{cap_w}" height="{cap_h}" '
-        f'rx="{cap_h / 2}" fill="{pill}"/>',
-        f'<circle cx="{cx + cap_w / 2 - 9:.1f}" cy="{cy:.1f}" r="2.6" fill="{mix(pill, "#ffffff", .18)}"/>',
-    )
-    # signal bars, then a battery, on the right of the status row
-    right = x + w - 18
-    c.add(
-        "".join(f'<rect x="{right - 46 + i * 3.8:.1f}" y="{cy + 4.5 - (3.4 + i * 1.9):.1f}" width="2.2" '
-                f'height="{3.4 + i * 1.9:.1f}" rx="1.1" fill="{ink}"/>' for i in range(4)),
-        f'<rect x="{right - 22:.1f}" y="{cy - 4.75:.1f}" width="19" height="9.5" rx="2.6" fill="none" '
-        f'stroke="{ink}" stroke-width="1.3"/>',
-        f'<rect x="{right - 20.4:.1f}" y="{cy - 2.9:.1f}" width="13.4" height="5.8" rx="1.3" fill="{ink}"/>',
-        f'<rect x="{right - 1.4:.1f}" y="{cy - 2.4:.1f}" width="1.8" height="4.8" rx=".9" fill="{ink}"/>',
+        f'<path d="M{bx - 110:.1f},{y + 9} V{y + BAR_H - 9}" stroke="{P["surface0"]}"/>',
+        f'<path d="M{bx - 89:.1f},{cy:.1f} h10" stroke="{ink}" stroke-width="1.4" stroke-linecap="round"/>',
+        f'<rect x="{bx - 56.5:.1f}" y="{cy - 4.5:.1f}" width="9" height="9" rx="1.5" fill="none" '
+        f'stroke="{ink}" stroke-width="1.4"/>',
+        f'<path d="M{bx - 24.5:.1f},{cy - 4.5:.1f} l9,9 M{bx - 15.5:.1f},{cy - 4.5:.1f} l-9,9" '
+        f'stroke="{ink}" stroke-width="1.4" stroke-linecap="round"/>',
     )
     return x + PAD, y + BAR_H + 16
 
