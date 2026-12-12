@@ -14,6 +14,7 @@ W = 840  # every card is 840 px wide; GitHub scales it to the column
 M = 10  # room for the window shadow
 BAR_H = 34
 PAD = 24
+S_PAD = 12  # extra room under the card so the drop shadow fades out naturally
 
 
 # ------------------------------------------------------------------ helpers
@@ -23,23 +24,48 @@ def window(c: Canvas, P: dict, h: float, title: str) -> tuple[float, float]:
 
     Desktop chrome, not phone chrome: a flat title bar carries the title on
     the left, and the minimise / maximise / close controls sit on the right
-    behind a hairline - the way a HarmonyOS PC window is dressed.
+    behind a hairline - the way a HarmonyOS PC window is dressed. The card's
+    material is layered like HarmonyOS does it: an ambient halo plus a close
+    key shadow lift it off the page, and dark cards catch an edge light and
+    a soft sheen along the top so they read as glass.
     """
     x, y, w = M, M, c.w - 2 * M
-    wh = h - 2 * M
+    wh = h - 2 * M - S_PAD
     dark = P["name"] == "dark"
     r = 24  # HarmonyOS keeps its window corners generous
     c.define(
         "drop",
-        '<filter id="drop" x="-6%" y="-8%" width="112%" height="125%">'
-        f'<feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="{P["shadow"]}" '
-        f'flood-opacity="{0.45 if dark else 0.10}"/></filter>',
+        '<filter id="drop" x="-8%" y="-40%" width="116%" height="190%">'
+        f'<feDropShadow dx="0" dy="0" stdDeviation="11" flood-color="{P["shadow"]}" '
+        f'flood-opacity="{0.26 if dark else 0.05}"/>'
+        f'<feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="{P["shadow"]}" '
+        f'flood-opacity="{0.18 if dark else 0.08}"/></filter>',
     )
-    c.add(
-        f'<rect x="{x}" y="{y}" width="{w}" height="{wh}" rx="{r}" fill="{P["base"]}" filter="url(#drop)"/>',
+    if dark:
+        c.define(
+            "gloss",
+            f'<linearGradient id="gloss" x1="0" y1="{y}" x2="0" y2="{y + wh}" gradientUnits="userSpaceOnUse">'
+            '<stop offset="0" stop-color="#ffffff" stop-opacity=".22"/>'
+            '<stop offset=".06" stop-color="#ffffff" stop-opacity="0"/></linearGradient>',
+        )
+        c.define(
+            "sheen",
+            f'<linearGradient id="sheen" x1="0" y1="{y}" x2="0" y2="{y + wh}" gradientUnits="userSpaceOnUse">'
+            '<stop offset="0" stop-color="#ffffff" stop-opacity=".05"/>'
+            '<stop offset=".25" stop-color="#ffffff" stop-opacity="0"/></linearGradient>',
+        )
+    body = [f'<rect x="{x}" y="{y}" width="{w}" height="{wh}" rx="{r}" fill="{P["base"]}" filter="url(#drop)"/>']
+    if dark:
+        # glass: the sheen washes over the whole pane from above
+        body.append(f'<rect x="{x}" y="{y}" width="{w}" height="{wh}" rx="{r}" fill="url(#sheen)"/>')
+    body.append(
         f'<rect x="{x + .5}" y="{y + .5}" width="{w - 1}" height="{wh - 1}" rx="{r - .5}" fill="none" '
         f'stroke="{P["surface0"]}"/>',
     )
+    c.add(*body)
+    if dark:
+        # a 1px edge light runs along the top rim, fading out over the corners
+        c.add(f'<path d="M{x + r},{y + .5} H{x + w - r}" stroke="url(#gloss)" stroke-width="1"/>')
     ink = P["subtext0"]
     cy = y + BAR_H / 2
     # flat title bar: the title on the left, same background as the content
@@ -124,7 +150,7 @@ def header(cfg: dict, P: dict) -> str:
     banner_h = len(rows) * size * lh
     y_sub = y_banner + banner_h + 10
     y_term = y_sub + 21 + 18
-    H = y_term + (1 + n_out) * line + 26 + M
+    H = y_term + (1 + n_out) * line + 26 + M + S_PAD
 
     c = Canvas(W, H)
     ox, oy = window(c, P, H, cfg["header"]["title"])
@@ -296,7 +322,7 @@ def neofetch(cfg: dict, P: dict, s: dict) -> str:
     size, lh = 14, 1.5
     line = size * lh
     rows = 2 + len(info) + 1
-    H = M * 2 + BAR_H + 16 + rows * line + 12
+    H = M * 2 + BAR_H + 16 + rows * line + 12 + S_PAD
     c = Canvas(W, H)
     ox, oy = window(c, P, H, "neofetch")
     t = Term(c, P, ox, oy, size=size, lh=lh)
@@ -391,7 +417,7 @@ def activity(cfg: dict, P: dict, s: dict) -> str:
     y_grid = M + BAR_H + 16 + 2 * line
     y_cells = y_grid + 20
     y_sum = y_cells + 7 * pitch + 16
-    H = y_sum + line + 18 + M
+    H = y_sum + line + 18 + M + S_PAD
     c = Canvas(W, H)
     ox, oy = window(c, P, H, "~/activity")
     t = Term(c, P, ox, oy, size=14, lh=1.5)
@@ -451,7 +477,7 @@ def activity(cfg: dict, P: dict, s: dict) -> str:
 def stack(cfg: dict, P: dict) -> str:
     files = cfg["stack"]["files"]
     line = 14 * 1.5
-    H = M * 2 + BAR_H + 16 + 2 * line + 14
+    H = M * 2 + BAR_H + 16 + 2 * line + 14 + S_PAD
     c = Canvas(W, H)
     ox, oy = window(c, P, H, "~/stack")
     t = Term(c, P, ox, oy, size=14, lh=1.5)
@@ -467,7 +493,7 @@ def stack(cfg: dict, P: dict) -> str:
 
 def footer(cfg: dict, P: dict) -> str:
     line = 14 * 1.45
-    H = M * 2 + BAR_H + 16 + line * 9 + 14
+    H = M * 2 + BAR_H + 16 + line * 9 + 14 + S_PAD
     c = Canvas(W, H)
     ox, oy = window(c, P, H, cfg["footer"]["title"])
     t = Term(c, P, ox, oy, size=14, lh=1.45)
