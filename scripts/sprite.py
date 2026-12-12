@@ -17,8 +17,8 @@ from term import Term
 # `^` the nose, `(` `)` the paws. Rows are centred on the widest one, otherwise
 # the head sits left of the body.
 ROWS = [
-    "     /\\_____/\\   ",
-    "   /  o   o  \\   ",
+    "    /\_____/\    ",
+    "   /  o   o  \   ",
     "  ( ==  ^  == )  ",
     "   )         (   ",
     "  (           )  ",
