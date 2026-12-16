@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 20 20" role="img" aria-label="版本">
+<title>版本</title>
+<defs><clipPath id="frame"><rect width="20" height="20" rx="0"/></clipPath></defs>
+
+<g clip-path="url(#frame)">
+<g shape-rendering="crispEdges">
+<path fill="#392b4b" d="M9 1h1v1H9ZM7 2h2v1H7ZM10 2h2v1H10ZM5 3h2v1H5ZM14 3h1v1H14ZM2 4h2v1H2ZM15 4h2v1H15ZM0 5h2v1H0ZM18 5h2v1H18ZM2 6h3v1H2ZM16 6h2v1H16ZM5 7h1v1H5ZM13 7h2v1H13ZM8 8h2v1H8ZM11 8h2v1H11ZM2 12h3v1H2ZM0 6h1v9H0ZM19 6h1v9H19ZM0 15h4v1H0ZM16 15h4v1H16ZM3 16h3v1H3ZM14 16h4v1H14ZM5 17h4v1H5ZM11 17h4v1H11ZM8 18h5v1H8ZM10 19h1v1H10Z"/>
+<path fill="#ffda86" d="M9 2h1v1H9ZM7 3h6v1H7ZM4 4h7v1H4ZM14 4h1v1H14ZM2 5h6v1H2ZM12 5h6v1H12ZM5 6h1v1H5ZM9 6h7v1H9ZM8 7h5v1H8ZM10 8h1v1H10Z"/>
+<path fill="#fff1bc" d="M13 3h1v1H13ZM11 4h3v1H11ZM8 5h4v1H8ZM6 6h3v1H6ZM6 7h2v5H6Z"/>
+<path fill="#fb9950" d="M1 6h1v1H1ZM1 7h4v1H1ZM1 8h5v4H1ZM8 9h2v3H8ZM1 12h1v1H1ZM5 12h5v1H5ZM1 13h9v2H1ZM4 15h6v1H4ZM6 16h4v1H6ZM9 17h1v1H9Z"/>
+<path fill="#d37549" d="M18 6h1v1H18ZM15 7h4v1H15ZM13 8h6v1H13ZM10 9h9v6H10ZM10 15h6v1H10ZM10 16h4v1H10ZM10 17h1v1H10Z"/>
+</g>
+
+</g>
+</svg>

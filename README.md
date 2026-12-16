@@ -1,49 +1,24 @@
-<!--
-  这些图都是 scripts/generate.py 画出来的。
-  改文字：编辑 config.toml 并提交，Actions 会在一分钟内重画。
-  数据卡片（neofetch、热力图）每天自动更新一次。
--->
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./shore/night-still.svg">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./shore/sunset-still.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./shore/night.svg">
+    <img src="./shore/sunset.svg" width="100%" alt="Pond · Hide yourself in the dark。系着红围巾的黑猫在海边望着灯塔。">
+  </picture>
+</p>
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pond-official/Pond-official/main/assets/header-dark.svg">
-  <img alt="pond@dmu — POND" src="https://raw.githubusercontent.com/Pond-official/Pond-official/main/assets/header-light.svg" width="100%">
-</picture>
+<p align="center">
+  你好，我是 <strong>Pond</strong>，来自大连医科大学。<br>
+  我用 <code>ArkTS</code> 和 <code>Python</code> 做校园小工具。
+</p>
 
 <p align="center">
   <a href="https://github.com/Pond-official/EDaYi"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pond-official/Pond-official/main/assets/badge-edayi-dark.svg">
-    <img alt="project: E大医" src="https://raw.githubusercontent.com/Pond-official/Pond-official/main/assets/badge-edayi-light.svg" height="28" align="middle">
-  </picture></a>&nbsp;
-  <a href="https://pond-official.github.io/e-dayi-agreement/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pond-official/Pond-official/main/assets/badge-agreement-dark.svg">
-    <img alt="agreement: 用户协议" src="https://raw.githubusercontent.com/Pond-official/Pond-official/main/assets/badge-agreement-light.svg" height="28" align="middle">
-  </picture></a>&nbsp;
-  <a href="https://www.dmu.edu.cn/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pond-official/Pond-official/main/assets/badge-dmu-dark.svg">
-    <img alt="base: DMU 大连" src="https://raw.githubusercontent.com/Pond-official/Pond-official/main/assets/badge-dmu-light.svg" height="28" align="middle">
+    <source media="(prefers-color-scheme: dark)" srcset="./shore/study-night.svg">
+    <img src="./shore/study.svg" width="100%" alt="E大医 · 鸿蒙校园助手。下节课在哪儿上？看一眼桌面就知道。HarmonyOS / ArkTS / ArkUI。点击查看项目。">
   </picture></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pond-official/Pond-official/main/profile/neofetch-dark.svg">
-  <img alt="neofetch — Pond 与 GitHub 统计" src="https://raw.githubusercontent.com/Pond-official/Pond-official/main/profile/neofetch-light.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pond-official/Pond-official/main/assets/stack-dark.svg">
-  <img alt="ls ~/stack" src="https://raw.githubusercontent.com/Pond-official/Pond-official/main/assets/stack-light.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pond-official/Pond-official/main/profile/activity-dark.svg">
-  <img alt="近一年的提交热力图" src="https://raw.githubusercontent.com/Pond-official/Pond-official/main/profile/activity-light.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pond-official/Pond-official/main/assets/footer-dark.svg">
-  <img alt="谢谢光临 · see you next time" src="https://raw.githubusercontent.com/Pond-official/Pond-official/main/assets/footer-light.svg" width="100%">
-</picture>
-
-</div>
+<p align="center">
+  <a href="https://github.com/Pond-official/EDaYi"><img src="./shore/source.svg" width="19" height="19" align="middle" alt="">&nbsp;源码</a>&nbsp; &nbsp; <a href="https://github.com/Pond-official/EDaYi/releases"><img src="./shore/versions.svg" width="19" height="19" align="middle" alt="">&nbsp;版本</a>&nbsp; &nbsp; <a href="https://github.com/Pond-official/EDaYi/issues"><img src="./shore/feedback.svg" width="19" height="19" align="middle" alt="">&nbsp;反馈</a>&nbsp; &nbsp; <a href="mailto:Pond_official@petalmail.com"><img src="./shore/mail.svg" width="19" height="19" align="middle" alt="">&nbsp;邮件</a>
+</p>

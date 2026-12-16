@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 20 20" role="img" aria-label="反馈">
+<title>反馈</title>
+<defs><clipPath id="frame"><rect width="20" height="20" rx="0"/></clipPath></defs>
+
+<g clip-path="url(#frame)">
+<g shape-rendering="crispEdges">
+<path fill="#392b4b" d="M2 2h16v1H2ZM1 3h2v1H1ZM17 3h2v1H17ZM0 4h2v1H0ZM18 4h2v1H18ZM5 8h2v2H5ZM9 8h2v2H9ZM13 8h2v2H13ZM0 5h1v8H0ZM19 5h1v8H19ZM0 13h2v1H0ZM18 13h2v1H18ZM1 14h2v1H1ZM17 14h2v1H17ZM2 15h2v1H2ZM8 15h10v1H8ZM6 16h2v1H6ZM3 16h1v2H3ZM5 17h2v1H5ZM3 18h2v1H3ZM3 19h1v1H3Z"/>
+<path fill="#8dd8b1" d="M16 3h1v1H16ZM2 4h1v1H2ZM16 4h2v1H16ZM1 5h18v3H1ZM1 8h4v2H1ZM7 8h2v2H7ZM11 8h2v2H11ZM15 8h4v2H15ZM1 10h18v3H1ZM3 14h14v1H3ZM4 15h4v1H4ZM4 16h2v1H4ZM4 17h1v1H4Z"/>
+<path fill="#c4f5cc" d="M3 3h13v2H3Z"/>
+<path fill="#52a89d" d="M2 13h16v1H2Z"/>
+</g>
+
+</g>
+</svg>
