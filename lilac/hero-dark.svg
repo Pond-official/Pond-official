@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="640" viewBox="0 0 960 320" role="img" aria-label="Pond · 月光、星尘与月牙上的猫咪">
+<title>Pond · little violet universe</title>
+<defs>
+<linearGradient id="background" x2="1" y2="1"><stop stop-color="#181421"/><stop offset=".54" stop-color="#201B2C"/><stop offset="1" stop-color="#332A45"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#E3B4D0" stop-opacity=".52"/><stop offset=".7" stop-color="#45385B" stop-opacity=".42"/><stop offset="1" stop-color="#181421" stop-opacity="0"/></radialGradient>
+<linearGradient id="moon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#282237"/><stop offset="1" stop-color="#45385B"/></linearGradient>
+<pattern id="grain" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".65" fill="#CFB9FA" opacity=".24"/></pattern>
+
+</defs>
+<rect width="960" height="320" rx="18" fill="url(#background)"/>
+<rect x="1" y="1" width="958" height="318" rx="17" fill="url(#grain)" opacity=".4"/>
+<rect x="8" y="8" width="944" height="304" rx="14" fill="none" stroke="#544665" stroke-width="1"/>
+<path d="M26 53 Q58 24 89 53 M866 54 Q898 25 930 54" fill="none" stroke="#544665" stroke-width="1.1"/>
+
+        <path d="M520 320 Q636 210 759 245 Q875 278 960 184 L960 320Z" fill="#332A45" opacity=".5"/>
+        <path d="M559 320 Q680 242 760 262 Q877 290 960 223 L960 320Z" fill="#45385B" opacity=".48"/>
+        <path d="M639 320 Q720 276 811 289 Q899 305 960 270 L960 320Z" fill="#201B2C"/>
+        <g fill="none" stroke="#A9A0C8" stroke-width="1.4" opacity=".64">
+          <path d="M591 300 Q596 273 585 254 M591 285 Q578 277 575 266 M594 278 Q607 267 606 255 M908 301 Q894 273 901 246 M901 280 Q881 271 880 257 M904 274 Q921 261 919 248"/>
+          <path d="M604 293 Q614 285 613 273 M917 289 Q930 280 930 267"/>
+        </g>
+        <g fill="#E3B4D0">
+          <circle cx="574" cy="264" r="3.8"/><circle cx="580" cy="260" r="3.2"/><circle cx="607" cy="255" r="3.4"/><circle cx="613" cy="271" r="2.8"/>
+          <circle cx="880" cy="256" r="3.5"/><circle cx="876" cy="252" r="2.6"/><circle cx="919" cy="248" r="3.5"/><circle cx="930" cy="266" r="2.7"/>
+        </g>
+<g font-family="'Segoe UI','Microsoft YaHei',sans-serif" fill="#F5F0FF">
+<text x="82" y="83" class="meta" letter-spacing="2.7">✦   PERSONAL SPACE   /   DALIAN, CN</text><text x="79" y="139" class="title">Pond</text><text x="83" y="182" class="quote">A little world in lilac</text><rect x="82" y="222" width="201" height="32" rx="16" fill="#302840"/><circle cx="101" cy="238" r="3" fill="#CFB9FA"/><text x="113" y="242" class="meta">大连 · 创作与校园生活</text><circle cx="755" cy="158" r="135" fill="url(#halo)"/><circle cx="755" cy="159" r="111" fill="none" stroke="#544665" stroke-width="1.2"/><circle cx="755" cy="159" r="119" fill="none" stroke="#544665" stroke-width=".8" stroke-dasharray="1 8" stroke-linecap="round"/>
+        <path d="M635 197 A121 121 0 1 0 762 37 A98 98 0 0 1 635 197Z" fill="url(#moon)" stroke="#544665" stroke-width="1.2"/>
+        <circle cx="700" cy="103" r="5" fill="#DFC995"/><circle cx="811" cy="89" r="3.2" fill="#D9ACB9"/>
+        <circle cx="840" cy="187" r="4" fill="#E3B4D0"/><circle cx="655" cy="164" r="2.5" fill="#DFC995"/>
+        <g transform="translate(755 184) scale(0.92)" stroke="#F5F0FF" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-17 12 Q-30 8 -27 -2 Q-25 -11 -17 -8" fill="none" stroke="#CFB9FA" stroke-width="3.8"/>
+      <path d="M-18 17 Q-25 9 -18 3 Q-13 -3 -5 1 Q0 -4 10 0 Q20 4 21 13 Q25 18 31 17" fill="#F5F0FF" stroke-width="1.6"/>
+      <path d="M-15 5 L-17 -7 L-7 0 M8 0 L18 -8 L18 5" fill="#F5F0FF" stroke-width="2"/>
+      <path d="M-12 -1 L-12 -4 L-9 -1 M12 -1 L15 -4 L15 -1" fill="#E3B4D0" stroke="none"/>
+      <path d="M-8 7 Q-6 10 -4 7 M8 7 Q10 10 12 7" fill="none" stroke="#332A45" stroke-width="1.6"/>
+      <path d="M0 10 L1 10 M0 10 Q-2 13 -4 12 M0 10 Q3 13 5 12" fill="none" stroke="#E3B4D0" stroke-width="1.2"/>
+      <path d="M-3 2 Q-9 2 -10 -3 Q-4 -7 1 0 Q6 -7 11 -3 Q10 3 3 2 Q0 8 -3 2Z" fill="#E3B4D0" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.3" fill="#DFC995" stroke="none"/>
+    </g>
+    <g fill="#CFB9FA" opacity=".82"><path d="M410 96 Q411 100 415 101 Q411 102 410 106 Q409 102 405 101 Q409 100 410 96Z" fill="#fff"/><path d="M926 107 Q927 112 932 113 Q927 114 926 119 Q925 114 920 113 Q925 112 926 107Z" fill="#fff"/><path d="M362 238 Q363 240 365 241 Q363 242 362 244 Q361 242 359 241 Q361 240 362 238Z" fill="#fff"/></g>
+    <g fill="#E3B4D0" opacity=".82"><circle cx="528" cy="129" r="2.2"/><circle cx="893" cy="160" r="2.7"/><circle cx="605" cy="219" r="1.8"/></g>
+    <path d="M392 103q0 -7 4 -7t4 7q7 0 7 4t-7 4q0 7 -4 7t-4 -7q-7 0 -7 -4t7 -4z" fill="#D9ACB9" opacity=".88"/>
+    <g transform="translate(908 222) scale(.48)" fill="#E3B4D0"><path d="M0 -11Q2 -1 11 0Q2 2 0 11Q-2 2 -11 0Q-2 -2 0 -11Z"/></g>
+    <path d="M641 232 Q753 280 870 232" fill="none" stroke="#40354F" stroke-width="1.3"/><text x="755" y="260" text-anchor="middle" class="caption">a tiny corner of the internet ✦</text>
+</g>
+<text x="31" y="303" class="meta" font-family="'Segoe UI',sans-serif" font-size="8" fill="#C1B7D3" letter-spacing="1.5">EST. 2024   ·   MOONLIT BUILDING</text>
+<style>.title{font-family:Georgia,'Times New Roman',serif;font-size:72px;font-weight:600;letter-spacing:-2.4px;fill:#F5F0FF}.quote{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:20px;fill:#CFB9FA}.meta{font-family:'Segoe UI','Microsoft YaHei',sans-serif;font-size:10px;fill:#C1B7D3}.caption{font-family:Georgia,serif;font-style:italic;font-size:10px;fill:#C1B7D3}</style>
+</svg>

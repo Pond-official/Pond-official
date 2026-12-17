@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="884" viewBox="0 0 480 442" role="img" aria-label="E大医 · 鸿蒙校园助手。桌面课表、上课提醒、成绩查询与期末倒计时。HarmonyOS / ArkTS。">
+<title>E大医 · 鸿蒙校园助手。桌面课表、上课提醒、成绩查询与期末倒计时。HarmonyOS / ArkTS。</title><defs><linearGradient id="paper" x2="1" y2="1"><stop stop-color="#F8F5FF"/><stop offset="1" stop-color="#E7DFFA"/></linearGradient></defs>
+    <rect width="480" height="442" rx="18" fill="url(#paper)" stroke="#DDD3F1"/>
+    <circle cx="453" cy="30" r="3" fill="#D59DBA"/><circle cx="436" cy="30" r="3" fill="#8873BD"/>
+    <path d="M18 26h18 M410 421h28" stroke="#CBBCE7" stroke-width="1"/>
+    <g font-family="'Segoe UI','Microsoft YaHei',sans-serif" fill="#372B50"><text x="30" y="61" class="p-title">E大医</text><text x="137" y="58" class="p-tag">校园生活 · 一站式小助手</text><text x="32" y="93" class="sub">把课表、提醒和常用查询，收进一个轻巧的桌面。</text>
+        <g class="chip"><rect x="30" y="116" width="124" height="27" rx="13.5" fill="#FFFFFF" stroke="#DDD3F1"/><circle cx="43" cy="129.5" r="3" fill="#8873BD"/><text x="52" y="134">桌面课表</text></g>
+        <g class="chip"><rect x="163" y="116" width="130" height="27" rx="13.5" fill="#FFFFFF" stroke="#DDD3F1"/><circle cx="177" cy="129.5" r="3" fill="#D59DBA"/><text x="186" y="134">上课提醒</text></g>
+        <g class="chip"><rect x="302" y="116" width="145" height="27" rx="13.5" fill="#FFFFFF" stroke="#DDD3F1"/><circle cx="316" cy="129.5" r="3" fill="#D6B77C"/><text x="326" y="134">期末倒计时</text></g>
+    <g transform="translate(43 181) scale(1.28)">
+      <rect x="5" y="7" width="254" height="152" rx="13" fill="#E7DFFA" opacity=".7"/>
+      <rect width="254" height="152" rx="13" fill="#FFFFFF" stroke="#DDD3F1" stroke-width="1.1"/>
+      <rect width="254" height="28" rx="13" fill="#F3EEFB"/><path d="M0 15h254v13H0Z" fill="#F3EEFB"/>
+      <circle cx="15" cy="14" r="3" fill="#D59DBA"/><circle cx="25" cy="14" r="3" fill="#D6B77C"/><circle cx="35" cy="14" r="3" fill="#8873BD"/>
+      <text x="50" y="18" class="topbar">E大医 · 今日课表</text>
+      <text x="17" y="51" class="appsmall">星期三  ·  第 8 周</text>
+      <rect x="14" y="61" width="150" height="69" rx="9" fill="#F8F5FF"/>
+      <text x="23" y="78" class="day">09:00</text><text x="70" y="78" class="class">生物化学 · 2 教 301</text>
+      <path d="M23 84h128" stroke="#DDD3F1"/>
+      <text x="23" y="101" class="day">10:50</text><text x="70" y="101" class="class">医学统计 · 1 教 202</text>
+      <path d="M23 107h128" stroke="#DDD3F1"/>
+      <text x="23" y="122" class="day">14:30</text><text x="70" y="122" class="class">大学英语 · 外语楼</text>
+      <rect x="175" y="48" width="65" height="83" rx="9" fill="#E7DFFA"/>
+      <circle cx="207" cy="69" r="14" fill="#FFFFFF"/>
+      <path d="M207 59v10l7 4" fill="none" stroke="#8873BD" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="207" y="99" text-anchor="middle" class="days">12</text><text x="207" y="114" text-anchor="middle" class="appsmall">天后期末</text>
+      <path d="M185 122h44" stroke="#D59DBA" stroke-width="2" stroke-linecap="round"/>
+    </g>
+          <g transform="translate(40 397)">
+            <rect width="171" height="27" rx="11" fill="#FFFFFF" stroke="#DDD3F1"/>
+            <circle cx="16" cy="13.5" r="8" fill="#E7DFFA"/>
+            <path d="M12 13.5h8M16 9.5v8" stroke="#8873BD" stroke-width="1.5" stroke-linecap="round"/>
+            <text x="30" y="17" class="foot">HarmonyOS  ·  ArkTS</text>
+          </g>
+          <g transform="translate(350 376) scale(.65)"><g transform="translate(80 28) scale(1.05)" stroke="#372B50" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-17 12 Q-30 8 -27 -2 Q-25 -11 -17 -8" fill="none" stroke="#8873BD" stroke-width="3.8"/>
+      <path d="M-18 17 Q-25 9 -18 3 Q-13 -3 -5 1 Q0 -4 10 0 Q20 4 21 13 Q25 18 31 17" fill="#372B50" stroke-width="1.6"/>
+      <path d="M-15 5 L-17 -7 L-7 0 M8 0 L18 -8 L18 5" fill="#372B50" stroke-width="2"/>
+      <path d="M-12 -1 L-12 -4 L-9 -1 M12 -1 L15 -4 L15 -1" fill="#D59DBA" stroke="none"/>
+      <path d="M-8 7 Q-6 10 -4 7 M8 7 Q10 10 12 7" fill="none" stroke="#E7DFFA" stroke-width="1.6"/>
+      <path d="M0 10 L1 10 M0 10 Q-2 13 -4 12 M0 10 Q3 13 5 12" fill="none" stroke="#D59DBA" stroke-width="1.2"/>
+      <path d="M-3 2 Q-9 2 -10 -3 Q-4 -7 1 0 Q6 -7 11 -3 Q10 3 3 2 Q0 8 -3 2Z" fill="#D59DBA" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.3" fill="#D6B77C" stroke="none"/>
+    </g></g></g>
+<style>.p-title{font-family:'Segoe UI','Microsoft YaHei',sans-serif;font-size:27px;font-weight:800;fill:#372B50}.p-tag{font-family:Georgia,'Microsoft YaHei',serif;font-size:11px;fill:#8873BD}.sub{font-size:11px;fill:#766C8B}.chip text{font-size:10px;fill:#372B50}.topbar{font-size:10px;font-weight:600;fill:#372B50}.appsmall{font-size:8.5px;fill:#766C8B}.day{font-size:8px;font-family:Georgia,serif;fill:#8873BD}.class{font-size:8.1px;fill:#372B50}.days{font-size:19px;font-family:Georgia,serif;fill:#372B50}.foot{font-size:8px;font-weight:700;letter-spacing:.6px;fill:#8873BD}.foot2{font-size:8px;fill:#766C8B}</style>
+</svg>
